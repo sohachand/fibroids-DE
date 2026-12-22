@@ -1,0 +1,11 @@
+# data and large artefacts — UMD is public; do not commit it
+*.nii
+*.nii.gz
+*.zip
+*.pth
+*.pt
+*.ckpt
+nnunet/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
